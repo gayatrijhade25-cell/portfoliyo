@@ -1,0 +1,49 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+body {
+    background-color: rgb(250, 249, 249);
+    font-family: Arial, sans-serif;
+
+}
+
+img {
+    border-radius: 70%;
+    width: 80px;
+    margin-top: 10px;
+
+}
+
+header {
+    text-align: center;
+    background-color: pink;
+    color: black;
+}
+
+section {
+    background-color: rgb(144, 235, 238);
+    height: 200px;
+    font-size: 20px;
+    box-shadow: 0px 4px 10px;
+    margin: 15px;
+    text-align: center;
+    align-content: center;
+}
+
+h2 {
+    color:brown;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    margin-top: 10px;
+    background-color: pink;
+
+}
+ul{
+    list-style-type: none;
+}
